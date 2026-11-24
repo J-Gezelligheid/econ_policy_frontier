@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-17 02:30:51",
+  "updated_at": "2026-11-24 04:36:56",
   "schema_version": 1,
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 138,
+    "fail_count": 136,
     "failed_examples": [
       "The Returns to Government R&amp;D: Evidence from US Appropriations Shocks :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
       "Based on a narrative classification of all significant postwar changes in R&D appropriatio :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
@@ -14,8 +14,8 @@
       "This paper studies the economic impacts of carbon pricing. Exploiting institutional featur :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
       "The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence  :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
       "We study the causal effects of global supply chain disruptions by constructing a new index :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
-      "Screening Property Rights for Innovation :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
-      "We develop a dynamic structural model of patent screening incorporating incentives, intrin :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your "
+      "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications fo :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
+      "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrat :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your "
     ],
     "note": "Set KIMI_API_KEY to enable Chinese translation."
   },
@@ -249,42 +249,66 @@
         "category": "Top 5",
         "issn": "0012-9682",
         "resolved_name": "Econometrica",
-        "issue_title": "Volume 94, Issue 5",
+        "issue_title": "Volume 94, Issue 6",
         "issue_url": "https://onlinelibrary.wiley.com/journal/14680262",
-        "matched_count": 3,
-        "total_in_issue": 14,
+        "matched_count": 5,
+        "total_in_issue": 17,
         "papers": [
           {
-            "title_en": "Screening Property Rights for Innovation",
+            "title_en": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta22363",
-            "authors": "William Matcham, Mark Schankerman",
+            "url": "https://doi.org/10.3982/ecta23194",
+            "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
             "date": "2026-01-01",
-            "abstract_en": "We develop a dynamic structural model of patent screening incorporating incentives, intrinsic motivation, and multiround negotiation. We use natural language processing to create a measure of patent distance, which together with detailed data on examiner decisions, enables us to estimate the model and study strategic decisions by applicants and examiners. Using the estimated model, we quantify the effectiveness of the U.S. Patent Office and evaluate counterfactual policy reforms. We find that patent screening is moderately effective, given the existing standards for patentability. Examiners exhibit substantial intrinsic motivation that strongly improves screening quality. We quantify the annual social costs of patent screening at $15.38bn, equivalent to 5% of total private sector R&D in the U.S. and show that reforms limiting the number of rounds of negotiation significantly reduce social costs.",
+            "abstract_en": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
             ]
           },
           {
-            "title_en": "Causal Inference for Spatial Treatments",
+            "title_en": "Comment on <i>‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri</i>",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta21571",
-            "authors": "Michael Pollmann",
+            "url": "https://doi.org/10.3982/ecta21760",
+            "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
             "date": "2026-01-01",
-            "abstract_en": "Many events and policies (treatments) occur at specific spatial locations, with researchers interested in their effects on nearby units. I approach the spatial treatment setting from an experimental perspective: What ideal experiment would we design to estimate the causal effects of spatial treatments? This perspective motivates a comparison between units near realized treatment locations and units near counterfactual (unrealized) candidate locations, which differs from current empirical practice. I derive design‐based standard errors that are straightforward to compute. For observational data, I propose machine learning methods to find counterfactual candidate locations when observable characteristics, rather than potential outcomes, determine treatment probabilities. To accommodate methods for high‐dimensional data in the theory, I extend a double machine learning result to the design‐based framework with spatial correlations. I apply the proposed methods to study the causal effects of grocery stores on foot traffic to nearby businesses during COVID‐19 shelter‐in‐place policies, finding a large positive effect at very short distances, with no effect at larger distances.",
+            "abstract_en": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "From Predictive Algorithms to the Automatic Generation of Anomalies",
+            "title_zh": "",
+            "url": "https://doi.org/10.3982/ecta22958",
+            "authors": "Sendhil Mullainathan, Ashesh Rambachan",
+            "date": "2026-01-01",
+            "abstract_en": "How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers' intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
             ]
           },
           {
-            "title_en": "Locally Robust Semiparametrically Efficient Bayesian Inference",
+            "title_en": "Optimal Formula Instruments",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta23242",
-            "authors": "Ulrich Müller, Andriy Norets",
+            "url": "https://doi.org/10.3982/ecta24250",
+            "authors": "Kirill Borusyak, Peter Hull",
             "date": "2026-01-01",
-            "abstract_en": "We propose a framework for making Bayesian parametric models robust to local misspecification. Suppose in a baseline parametric model, a parameter of interest has an interpretation in an encompassing semiparametric model. Bayesian and maximum likelihood estimators are generally biased under local misspecification. We propose to augment the baseline likelihood by a multiplicative factor that involves scores for the baseline model, the efficient scores for the encompassing semiparametric model, and an auxiliary parameter that has the same dimension as the parameter of interest. We show that the marginal posterior for the parameter of interest in the augmented model is asymptotically normal with mean equal to the semiparametrically efficient estimator and variance equal to the semiparametric efficiency bound. The suggested augmentation robustifies the baseline parametric model to local misspecification, while preserving the appeal of Bayesian inference. We develop an MCMC algorithm for the augmented model and illustrate the approach in applications.",
+            "abstract_en": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "人工智能"
+            ]
+          },
+          {
+            "title_en": "Two‐Sided Markets Shaped by Platform‐Guided Search",
+            "title_zh": "",
+            "url": "https://doi.org/10.3982/ecta22288",
+            "authors": "Kwok Hao Lee, Leon Musolff",
+            "date": "2026-01-01",
+            "abstract_en": "This paper investigates concerns that vertically integrated platforms like Amazon steer demand toward their own offers via algorithmic prominence, potentially harming consumers. On Amazon, for each product, the Buybox prominence algorithm selects one seller to feature, influencing which offers consumers consider. Using novel Amazon sales and Buybox (prominence) data, we estimate a structural model capturing the effects of such algorithmic prominence on consumer choices, seller pricing, and entry. We find that the platform can indeed steer demand as 95% of consumers consider only the Buybox offer. The Buybox is highly price‐elastic (−21), but skews toward Amazon's own offers, which are featured as frequently as observably similar offers priced 5% cheaper. Still, as consumers prefer these offers, this skew does not amount to self‐preferencing in the sense of harming consumers: consumer surplus is roughly maximized at the estimated Amazon Buybox advantage, which balances higher prices against showing consumers their preferred offers.",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
@@ -541,45 +565,21 @@
         "category": "General field",
         "issn": "0034-6535",
         "resolved_name": "The Review of Economics and Statistics",
-        "issue_title": "Volume 108, Issue 5",
+        "issue_title": "Volume 108, Issue 6",
         "issue_url": "https://direct.mit.edu/rest",
-        "matched_count": 3,
-        "total_in_issue": 24,
+        "matched_count": 1,
+        "total_in_issue": 20,
         "papers": [
           {
-            "title_en": "The Unobserved Returns to Entrepreneurship",
+            "title_en": "A Nearly Similar Powerful Test for Mediation",
             "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01437",
-            "authors": "Sarada",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract This paper presents an alternative perspective to a long-standing empirical puzzle: that most entrepreneurs persevere despite persistently low earnings. Because entrepreneurial earnings are notoriously difficult to measure, I approach the question from an expenditure angle. I look at how switching into self-employment corresponds to changes in reported earnings versus expenditure. Using 45 years of longitudinal data, I find that individuals report earning 27.7% less in self-employment, while spending 3.8% more. This household expenditure premium accrues with entrepreneurial experience and is not offset by lower savings or longer work hours. The results hold in highly educated and incorporated business owner subsamples.",
+            "url": "https://doi.org/10.1162/rest_a_01465",
+            "authors": "Kees Jan van Garderen, Noud P. A. van Giersbergen",
+            "date": "2026-11-19",
+            "abstract_en": "Abstract We derive a new powerful, simple test for mediation. Testing for mediation is empirically important and the no-mediation hypothesis H0:θ1θ2=0 poses a theoretical problem, nonregular at the origin, where standard tests have extremely low rejection probabilities. We prove that a similar test only exists if 1/α∈N. It is unique, but with unfortunate properties. An innovative varying-g method is introduced to derive a nearly similar test, gopt, with power close to the envelope without these undesirable properties, and a second, less similar test, g1.2, with more empirical appeal. Results are illustrated in an educational setting.",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
-            ]
-          },
-          {
-            "title_en": "Estimating Nursing Home Quality with Selection",
-            "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01449",
-            "authors": "Andrew Olenski, Szymon Sacher",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract We use variational inference (VI), a technique from the machine learning literature, to estimate a mortality-based Bayesian model of nursing home quality accounting for selection. We demonstrate how one can use VI to quickly and flexibly estimate a high-dimensional economic model with large datasets. Using our facility quality estimates, we examine the correlates of quality and find that public report cards have near-zero correlation. We then show that in contrast to prior literature, higher-quality nursing homes fared better during the pandemic: a one standard deviation increase in quality corresponds to 2.5% fewer COVID-19 cases.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Misperceived Social Norms and Willingness to Act Against Climate Change",
-            "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01468",
-            "authors": "Peter Andre, Teodora Boneva, Felix Chopra, Armin Falk",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract We document the individual willingness to act against climate change and study the role of social norms in a large sample of U.S. adults. Individual beliefs about social norms positively predict pro-climate donations, comparable in strength to universal moral values and economic preferences. However, we document systematic misperceptions of social norms. Respondents vastly underestimate the prevalence of climate-friendly behaviors and norms. Correcting these misperceptions in an experiment causally raises individual willingness to act against climate change and individual support for climate policies. The effects are strongest for individuals who are skeptical about the existence and threat of global warming.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
             ]
           }
         ],
@@ -595,7 +595,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 4,
+        "total_in_issue": 5,
         "papers": [],
         "error": null
       },
@@ -609,7 +609,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 3,
-        "total_in_issue": 38,
+        "total_in_issue": 40,
         "papers": [
           {
             "title_en": "Can pollution monitors work where they do not measure? Evidence from China",
@@ -660,7 +660,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 3,
-        "total_in_issue": 33,
+        "total_in_issue": 36,
         "papers": [
           {
             "title_en": "Transportation networks, technology adoption, and structural transformation",
@@ -764,7 +764,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
         "matched_count": 2,
-        "total_in_issue": 15,
+        "total_in_issue": 18,
         "papers": [
           {
             "title_en": "Convergence to collusion in algorithmic pricing",
@@ -802,8 +802,8 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 1",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 9,
-        "total_in_issue": 18,
+        "matched_count": 11,
+        "total_in_issue": 22,
         "papers": [
           {
             "title_en": "The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
@@ -880,6 +880,18 @@
             ]
           },
           {
+            "title_en": "Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105654",
+            "authors": "Hao Wang, Ying Jiang",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
             "title_en": "Selective industrial policy for the EU open strategic autonomy: The role of products' relatedness",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105656",
@@ -892,10 +904,10 @@
             ]
           },
           {
-            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
+            "title_en": "Challenges, opportunities, and policies for dual use innovation",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105655",
-            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
+            "url": "https://doi.org/10.1016/j.respol.2026.105658",
+            "authors": "Matthijs J. Janssen, Bart Hollants, Maryse M.H. Chappin, Ellen H.M. Moors",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -908,6 +920,18 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105642",
             "authors": "Astrid Marinoni, John Voorheis",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105655",
+            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1229,8 +1253,8 @@
         "resolved_name": "Journal of Environmental Economics and Management",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 7,
-        "total_in_issue": 19,
+        "matched_count": 8,
+        "total_in_issue": 22,
         "papers": [
           {
             "title_en": "The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam",
@@ -1242,6 +1266,18 @@
             "abstract_zh": "",
             "matched_topics": [
               "产业政策"
+            ]
+          },
+          {
+            "title_en": "Where does the marginal methane molecule come from? Implications of LNG exports for US natural gas supply and methane emissions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103444",
+            "authors": "Brian C. Prest",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
             ]
           },
           {
@@ -1353,29 +1389,17 @@
         "category": "Environment / energy",
         "issn": "0140-9883",
         "resolved_name": "Energy Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
-        "matched_count": 12,
-        "total_in_issue": 24,
+        "matched_count": 7,
+        "total_in_issue": 19,
         "papers": [
           {
-            "title_en": "Strategies to minimize energy vulnerability: A machine learning assessment of the roles of artificial intelligence innovations, green investments, and energy balance",
+            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109697",
-            "authors": "Emmanuel Uche, Ali Shadady, Mamdouh Abdulaziz Saleh AL-Faryan",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "(Un)intended consequences of extreme heatwaves for air pollution and its social cost: Evidence from the power sector in China",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109674",
-            "authors": "Pin Sun, Yu’an Wang, Yang Wang, Wei Dai, Qingchen Chao, Bowei Guo, Chenpeng Wang",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
+            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1383,35 +1407,11 @@
             ]
           },
           {
-            "title_en": "Financial contagion of climate risk: evidence from cross-industry complex networks and machine learning",
+            "title_en": "Rare earth markets and the energy transition: Multifractal cross-correlations with macro-financial factors before and after COVID-19",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109670",
-            "authors": "Xiao-Li Gong, Xiu-Chao Zhang, Xiong Xiong",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Patent agglomeration and environmental efficiency: effects and mechanisms in Africa",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109647",
-            "authors": "Rockson Sai, Hongping Yuan, Ebenezer Kwabena Takyi, Hermas Abudu, Stephen Duah Agyeman",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Asymmetric impacts of clean energy investment and Fintech on land degradation: Kernel quantile evidence from Pakistan",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109659",
-            "authors": "Sami Ullah, Zuopeng Justin Zhang, Runqing Zhu",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109698",
+            "authors": "Lucas Pordeus, Werner Kristjanpoller, Benjamin Miranda Tabak",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1419,11 +1419,11 @@
             ]
           },
           {
-            "title_en": "Climate policy spillovers through global value chains: Directional asymmetry and supply-chain heterogeneity in manufacturing",
+            "title_en": "Is endogenous technical change better for modeling co-benefits of air pollution control and carbon abatement in China? A comparative analysis of LBD and AEEI of renewable energy based on CGE model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109691",
-            "authors": "Minji Kim, Eunnyeong Heo",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109711",
+            "authors": "Bo Shi, Qiuhui Jiang, Minjun Shi",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1431,11 +1431,11 @@
             ]
           },
           {
-            "title_en": "Uncovering household carbon emissions in a lower-fertility, shrinking society",
+            "title_en": "Distributional and efficiency impacts of supranational carbon budget allocations",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109672",
-            "authors": "Kaitong Yang, Jun Wu, Ling Li, Ling Tang",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109699",
+            "authors": "Gustav Fredriksson, Florian Landis, Sebastian Rausch",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1443,11 +1443,24 @@
             ]
           },
           {
-            "title_en": "Do crises integrate or fragment energy transition metals markets? Evidence from a connectedness-based crisis typology",
+            "title_en": "Synergistic policy intervention for green investment and bond pricing: An optimization framework with carbon credits and subsidies",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109671",
-            "authors": "Abdulla Al-Haddad, Azzam Abu-Rayash",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109705",
+            "authors": "Huiling Huang, Yixiang Tian, Chabi Marcellin Daki Dominique, Wenjun Zhu",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "产业政策",
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
+            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1455,47 +1468,11 @@
             ]
           },
           {
-            "title_en": "Policy design and firm-level energy efficiency: Evidence from emissions trading versus command-and-control in Korea",
+            "title_en": "Beyond external pressure: how management technical proficiency and financial slack shape hospitals' response to environmental regulation",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109678",
-            "authors": "Inseok Park, Donggyu Yi",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Beyond GDP: Quantifying heterogeneous impact of climate change on social progress",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109660",
-            "authors": "Naveen Kumar",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Does cross-regional electricity transfer reduce carbon inequality? Evidence from ultra-high voltage transmission in China",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109686",
-            "authors": "Fan Zhang, Shujie Yao, Xiyi Chen, Feng Wang",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Long-term impacts of climate change on electricity demand and household expenditure in Saudi Arabia",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109648",
-            "authors": "Ansir Ilyas, Puneet Kamboj, Fahad Alswaina, Pavithra Kumar Shetty, Mohamad Hejazi, Yoshihide Wada",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109719",
+            "authors": "Shanshan Yu, Jie Wu, Juntao Du, Yanwu Song",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -1515,7 +1492,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/resource-and-energy-economics",
         "matched_count": 5,
-        "total_in_issue": 12,
+        "total_in_issue": 13,
         "papers": [
           {
             "title_en": "Does renewable energy policy reduce recycling? Considering the conflicts between environmental targets",
@@ -1680,42 +1657,66 @@
         "category": "Top 5",
         "issn": "0012-9682",
         "resolved_name": "Econometrica",
-        "issue_title": "Volume 94, Issue 5",
+        "issue_title": "Volume 94, Issue 6",
         "issue_url": "https://onlinelibrary.wiley.com/journal/14680262",
-        "matched_count": 3,
-        "total_in_issue": 14,
+        "matched_count": 5,
+        "total_in_issue": 17,
         "papers": [
           {
-            "title_en": "Screening Property Rights for Innovation",
+            "title_en": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta22363",
-            "authors": "William Matcham, Mark Schankerman",
+            "url": "https://doi.org/10.3982/ecta23194",
+            "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
             "date": "2026-01-01",
-            "abstract_en": "We develop a dynamic structural model of patent screening incorporating incentives, intrinsic motivation, and multiround negotiation. We use natural language processing to create a measure of patent distance, which together with detailed data on examiner decisions, enables us to estimate the model and study strategic decisions by applicants and examiners. Using the estimated model, we quantify the effectiveness of the U.S. Patent Office and evaluate counterfactual policy reforms. We find that patent screening is moderately effective, given the existing standards for patentability. Examiners exhibit substantial intrinsic motivation that strongly improves screening quality. We quantify the annual social costs of patent screening at $15.38bn, equivalent to 5% of total private sector R&D in the U.S. and show that reforms limiting the number of rounds of negotiation significantly reduce social costs.",
+            "abstract_en": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
             ]
           },
           {
-            "title_en": "Causal Inference for Spatial Treatments",
+            "title_en": "Comment on <i>‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri</i>",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta21571",
-            "authors": "Michael Pollmann",
+            "url": "https://doi.org/10.3982/ecta21760",
+            "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
             "date": "2026-01-01",
-            "abstract_en": "Many events and policies (treatments) occur at specific spatial locations, with researchers interested in their effects on nearby units. I approach the spatial treatment setting from an experimental perspective: What ideal experiment would we design to estimate the causal effects of spatial treatments? This perspective motivates a comparison between units near realized treatment locations and units near counterfactual (unrealized) candidate locations, which differs from current empirical practice. I derive design‐based standard errors that are straightforward to compute. For observational data, I propose machine learning methods to find counterfactual candidate locations when observable characteristics, rather than potential outcomes, determine treatment probabilities. To accommodate methods for high‐dimensional data in the theory, I extend a double machine learning result to the design‐based framework with spatial correlations. I apply the proposed methods to study the causal effects of grocery stores on foot traffic to nearby businesses during COVID‐19 shelter‐in‐place policies, finding a large positive effect at very short distances, with no effect at larger distances.",
+            "abstract_en": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "From Predictive Algorithms to the Automatic Generation of Anomalies",
+            "title_zh": "",
+            "url": "https://doi.org/10.3982/ecta22958",
+            "authors": "Sendhil Mullainathan, Ashesh Rambachan",
+            "date": "2026-01-01",
+            "abstract_en": "How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers' intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
             ]
           },
           {
-            "title_en": "Locally Robust Semiparametrically Efficient Bayesian Inference",
+            "title_en": "Optimal Formula Instruments",
             "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta23242",
-            "authors": "Ulrich Müller, Andriy Norets",
+            "url": "https://doi.org/10.3982/ecta24250",
+            "authors": "Kirill Borusyak, Peter Hull",
             "date": "2026-01-01",
-            "abstract_en": "We propose a framework for making Bayesian parametric models robust to local misspecification. Suppose in a baseline parametric model, a parameter of interest has an interpretation in an encompassing semiparametric model. Bayesian and maximum likelihood estimators are generally biased under local misspecification. We propose to augment the baseline likelihood by a multiplicative factor that involves scores for the baseline model, the efficient scores for the encompassing semiparametric model, and an auxiliary parameter that has the same dimension as the parameter of interest. We show that the marginal posterior for the parameter of interest in the augmented model is asymptotically normal with mean equal to the semiparametrically efficient estimator and variance equal to the semiparametric efficiency bound. The suggested augmentation robustifies the baseline parametric model to local misspecification, while preserving the appeal of Bayesian inference. We develop an MCMC algorithm for the augmented model and illustrate the approach in applications.",
+            "abstract_en": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "人工智能"
+            ]
+          },
+          {
+            "title_en": "Two‐Sided Markets Shaped by Platform‐Guided Search",
+            "title_zh": "",
+            "url": "https://doi.org/10.3982/ecta22288",
+            "authors": "Kwok Hao Lee, Leon Musolff",
+            "date": "2026-01-01",
+            "abstract_en": "This paper investigates concerns that vertically integrated platforms like Amazon steer demand toward their own offers via algorithmic prominence, potentially harming consumers. On Amazon, for each product, the Buybox prominence algorithm selects one seller to feature, influencing which offers consumers consider. Using novel Amazon sales and Buybox (prominence) data, we estimate a structural model capturing the effects of such algorithmic prominence on consumer choices, seller pricing, and entry. We find that the platform can indeed steer demand as 95% of consumers consider only the Buybox offer. The Buybox is highly price‐elastic (−21), but skews toward Amazon's own offers, which are featured as frequently as observably similar offers priced 5% cheaper. Still, as consumers prefer these offers, this skew does not amount to self‐preferencing in the sense of harming consumers: consumer surplus is roughly maximized at the estimated Amazon Buybox advantage, which balances higher prices against showing consumers their preferred offers.",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
@@ -1972,45 +1973,21 @@
         "category": "General field",
         "issn": "0034-6535",
         "resolved_name": "The Review of Economics and Statistics",
-        "issue_title": "Volume 108, Issue 5",
+        "issue_title": "Volume 108, Issue 6",
         "issue_url": "https://direct.mit.edu/rest",
-        "matched_count": 3,
-        "total_in_issue": 24,
+        "matched_count": 1,
+        "total_in_issue": 20,
         "papers": [
           {
-            "title_en": "The Unobserved Returns to Entrepreneurship",
+            "title_en": "A Nearly Similar Powerful Test for Mediation",
             "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01437",
-            "authors": "Sarada",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract This paper presents an alternative perspective to a long-standing empirical puzzle: that most entrepreneurs persevere despite persistently low earnings. Because entrepreneurial earnings are notoriously difficult to measure, I approach the question from an expenditure angle. I look at how switching into self-employment corresponds to changes in reported earnings versus expenditure. Using 45 years of longitudinal data, I find that individuals report earning 27.7% less in self-employment, while spending 3.8% more. This household expenditure premium accrues with entrepreneurial experience and is not offset by lower savings or longer work hours. The results hold in highly educated and incorporated business owner subsamples.",
+            "url": "https://doi.org/10.1162/rest_a_01465",
+            "authors": "Kees Jan van Garderen, Noud P. A. van Giersbergen",
+            "date": "2026-11-19",
+            "abstract_en": "Abstract We derive a new powerful, simple test for mediation. Testing for mediation is empirically important and the no-mediation hypothesis H0:θ1θ2=0 poses a theoretical problem, nonregular at the origin, where standard tests have extremely low rejection probabilities. We prove that a similar test only exists if 1/α∈N. It is unique, but with unfortunate properties. An innovative varying-g method is introduced to derive a nearly similar test, gopt, with power close to the envelope without these undesirable properties, and a second, less similar test, g1.2, with more empirical appeal. Results are illustrated in an educational setting.",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
-            ]
-          },
-          {
-            "title_en": "Estimating Nursing Home Quality with Selection",
-            "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01449",
-            "authors": "Andrew Olenski, Szymon Sacher",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract We use variational inference (VI), a technique from the machine learning literature, to estimate a mortality-based Bayesian model of nursing home quality accounting for selection. We demonstrate how one can use VI to quickly and flexibly estimate a high-dimensional economic model with large datasets. Using our facility quality estimates, we examine the correlates of quality and find that public report cards have near-zero correlation. We then show that in contrast to prior literature, higher-quality nursing homes fared better during the pandemic: a one standard deviation increase in quality corresponds to 2.5% fewer COVID-19 cases.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Misperceived Social Norms and Willingness to Act Against Climate Change",
-            "title_zh": "",
-            "url": "https://doi.org/10.1162/rest_a_01468",
-            "authors": "Peter Andre, Teodora Boneva, Felix Chopra, Armin Falk",
-            "date": "2026-09-15",
-            "abstract_en": "Abstract We document the individual willingness to act against climate change and study the role of social norms in a large sample of U.S. adults. Individual beliefs about social norms positively predict pro-climate donations, comparable in strength to universal moral values and economic preferences. However, we document systematic misperceptions of social norms. Respondents vastly underestimate the prevalence of climate-friendly behaviors and norms. Correcting these misperceptions in an experiment causally raises individual willingness to act against climate change and individual support for climate policies. The effects are strongest for individuals who are skeptical about the existence and threat of global warming.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
             ]
           }
         ],
@@ -2026,7 +2003,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 4,
+        "total_in_issue": 5,
         "papers": [],
         "error": null
       },
@@ -2040,7 +2017,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 3,
-        "total_in_issue": 38,
+        "total_in_issue": 40,
         "papers": [
           {
             "title_en": "Can pollution monitors work where they do not measure? Evidence from China",
@@ -2091,7 +2068,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 3,
-        "total_in_issue": 33,
+        "total_in_issue": 36,
         "papers": [
           {
             "title_en": "Transportation networks, technology adoption, and structural transformation",
@@ -2195,7 +2172,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
         "matched_count": 2,
-        "total_in_issue": 15,
+        "total_in_issue": 18,
         "papers": [
           {
             "title_en": "Convergence to collusion in algorithmic pricing",
@@ -2233,8 +2210,8 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 1",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 9,
-        "total_in_issue": 18,
+        "matched_count": 11,
+        "total_in_issue": 22,
         "papers": [
           {
             "title_en": "The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
@@ -2311,6 +2288,18 @@
             ]
           },
           {
+            "title_en": "Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105654",
+            "authors": "Hao Wang, Ying Jiang",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
             "title_en": "Selective industrial policy for the EU open strategic autonomy: The role of products' relatedness",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105656",
@@ -2323,10 +2312,10 @@
             ]
           },
           {
-            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
+            "title_en": "Challenges, opportunities, and policies for dual use innovation",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105655",
-            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
+            "url": "https://doi.org/10.1016/j.respol.2026.105658",
+            "authors": "Matthijs J. Janssen, Bart Hollants, Maryse M.H. Chappin, Ellen H.M. Moors",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2339,6 +2328,18 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105642",
             "authors": "Astrid Marinoni, John Voorheis",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105655",
+            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2660,8 +2661,8 @@
         "resolved_name": "Journal of Environmental Economics and Management",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 7,
-        "total_in_issue": 19,
+        "matched_count": 8,
+        "total_in_issue": 22,
         "papers": [
           {
             "title_en": "The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam",
@@ -2673,6 +2674,18 @@
             "abstract_zh": "",
             "matched_topics": [
               "产业政策"
+            ]
+          },
+          {
+            "title_en": "Where does the marginal methane molecule come from? Implications of LNG exports for US natural gas supply and methane emissions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103444",
+            "authors": "Brian C. Prest",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
             ]
           },
           {
@@ -2784,29 +2797,17 @@
         "category": "Environment / energy",
         "issn": "0140-9883",
         "resolved_name": "Energy Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
-        "matched_count": 12,
-        "total_in_issue": 24,
+        "matched_count": 7,
+        "total_in_issue": 19,
         "papers": [
           {
-            "title_en": "Strategies to minimize energy vulnerability: A machine learning assessment of the roles of artificial intelligence innovations, green investments, and energy balance",
+            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109697",
-            "authors": "Emmanuel Uche, Ali Shadady, Mamdouh Abdulaziz Saleh AL-Faryan",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "(Un)intended consequences of extreme heatwaves for air pollution and its social cost: Evidence from the power sector in China",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109674",
-            "authors": "Pin Sun, Yu’an Wang, Yang Wang, Wei Dai, Qingchen Chao, Bowei Guo, Chenpeng Wang",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
+            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2814,35 +2815,11 @@
             ]
           },
           {
-            "title_en": "Financial contagion of climate risk: evidence from cross-industry complex networks and machine learning",
+            "title_en": "Rare earth markets and the energy transition: Multifractal cross-correlations with macro-financial factors before and after COVID-19",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109670",
-            "authors": "Xiao-Li Gong, Xiu-Chao Zhang, Xiong Xiong",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Patent agglomeration and environmental efficiency: effects and mechanisms in Africa",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109647",
-            "authors": "Rockson Sai, Hongping Yuan, Ebenezer Kwabena Takyi, Hermas Abudu, Stephen Duah Agyeman",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Asymmetric impacts of clean energy investment and Fintech on land degradation: Kernel quantile evidence from Pakistan",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109659",
-            "authors": "Sami Ullah, Zuopeng Justin Zhang, Runqing Zhu",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109698",
+            "authors": "Lucas Pordeus, Werner Kristjanpoller, Benjamin Miranda Tabak",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2850,11 +2827,11 @@
             ]
           },
           {
-            "title_en": "Climate policy spillovers through global value chains: Directional asymmetry and supply-chain heterogeneity in manufacturing",
+            "title_en": "Is endogenous technical change better for modeling co-benefits of air pollution control and carbon abatement in China? A comparative analysis of LBD and AEEI of renewable energy based on CGE model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109691",
-            "authors": "Minji Kim, Eunnyeong Heo",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109711",
+            "authors": "Bo Shi, Qiuhui Jiang, Minjun Shi",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2862,11 +2839,11 @@
             ]
           },
           {
-            "title_en": "Uncovering household carbon emissions in a lower-fertility, shrinking society",
+            "title_en": "Distributional and efficiency impacts of supranational carbon budget allocations",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109672",
-            "authors": "Kaitong Yang, Jun Wu, Ling Li, Ling Tang",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109699",
+            "authors": "Gustav Fredriksson, Florian Landis, Sebastian Rausch",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2874,11 +2851,24 @@
             ]
           },
           {
-            "title_en": "Do crises integrate or fragment energy transition metals markets? Evidence from a connectedness-based crisis typology",
+            "title_en": "Synergistic policy intervention for green investment and bond pricing: An optimization framework with carbon credits and subsidies",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109671",
-            "authors": "Abdulla Al-Haddad, Azzam Abu-Rayash",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109705",
+            "authors": "Huiling Huang, Yixiang Tian, Chabi Marcellin Daki Dominique, Wenjun Zhu",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "产业政策",
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
+            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2886,47 +2876,11 @@
             ]
           },
           {
-            "title_en": "Policy design and firm-level energy efficiency: Evidence from emissions trading versus command-and-control in Korea",
+            "title_en": "Beyond external pressure: how management technical proficiency and financial slack shape hospitals' response to environmental regulation",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109678",
-            "authors": "Inseok Park, Donggyu Yi",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Beyond GDP: Quantifying heterogeneous impact of climate change on social progress",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109660",
-            "authors": "Naveen Kumar",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Does cross-regional electricity transfer reduce carbon inequality? Evidence from ultra-high voltage transmission in China",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109686",
-            "authors": "Fan Zhang, Shujie Yao, Xiyi Chen, Feng Wang",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Long-term impacts of climate change on electricity demand and household expenditure in Saudi Arabia",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109648",
-            "authors": "Ansir Ilyas, Puneet Kamboj, Fahad Alswaina, Pavithra Kumar Shetty, Mohamad Hejazi, Yoshihide Wada",
-            "date": "2026-12-01",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109719",
+            "authors": "Shanshan Yu, Jie Wu, Juntao Du, Yanwu Song",
+            "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2946,7 +2900,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/resource-and-energy-economics",
         "matched_count": 5,
-        "total_in_issue": 12,
+        "total_in_issue": 13,
         "papers": [
           {
             "title_en": "Does renewable energy policy reduce recycling? Considering the conflicts between environmental targets",
@@ -3023,7 +2977,7 @@
       "papers": [],
       "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: 403 Client Error: Forbidden for url: https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv"
     },
-    "total_matches": 90,
+    "total_matches": 88,
     "note": "Latest issue TOCs from economics top journals and field-top journals plus recent NBER Working Papers, filtered by title/abstract keywords for industrial policy, innovation, green development, and artificial intelligence."
   }
 }
