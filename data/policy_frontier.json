@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-24 04:36:56",
+  "updated_at": "2026-12-01 09:09:08",
   "schema_version": 1,
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 136,
+    "fail_count": 122,
     "failed_examples": [
       "The Returns to Government R&amp;D: Evidence from US Appropriations Shocks :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
       "Based on a narrative classification of all significant postwar changes in R&D appropriatio :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
@@ -595,7 +595,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 5,
+        "total_in_issue": 10,
         "papers": [],
         "error": null
       },
@@ -608,9 +608,21 @@
         "resolved_name": "Journal of Development Economics",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
-        "matched_count": 3,
-        "total_in_issue": 40,
+        "matched_count": 4,
+        "total_in_issue": 45,
         "papers": [
+          {
+            "title_en": "Introduction to special issue: Integrating earth observation into impact studies in agriculture and climate change",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103965",
+            "authors": "Ariel BenYishay, Karen Macours, Manjula Ranagalage, Kunwar K. Singh",
+            "date": "2027-02-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "Can pollution monitors work where they do not measure? Evidence from China",
             "title_zh": "",
@@ -660,7 +672,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 3,
-        "total_in_issue": 36,
+        "total_in_issue": 37,
         "papers": [
           {
             "title_en": "Transportation networks, technology adoption, and structural transformation",
@@ -722,33 +734,21 @@
         "category": "Industrial organization",
         "issn": "0741-6261",
         "resolved_name": "The RAND Journal of Economics",
-        "issue_title": "Volume 57, Issue 3",
+        "issue_title": "Volume 57, Issue 4",
         "issue_url": "https://onlinelibrary.wiley.com/journal/17562171",
-        "matched_count": 2,
-        "total_in_issue": 16,
+        "matched_count": 1,
+        "total_in_issue": 7,
         "papers": [
           {
-            "title_en": "Cleaner but Volatile Energy? The Effect of Coal Plant Retirement on Market Competition in the Wholesale Electricity Market",
+            "title_en": "Demand Estimation with Text and Image Data",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70064",
-            "authors": "Harim Kim",
-            "date": "2026-09-01",
-            "abstract_en": "ABSTRACT The energy transition from coal to gas is reshaping the power sector to rely more on gas generation, which is cleaner but has more variable input costs. Using counterfactual analysis, I study the competitive effects of this transition, by considering several transition paths that differ in the types of firms involved in retiring coal plants and investing in gas plants. I show that the variable nature of the marginal cost of gas generation creates an environment in which market power could increase after the transition. However, the transition's impact on competition depends on the characteristics of the firms investing in new gas generation; the adverse impact is mitigated under a well‐planned transition that leads to a more competitive industry structure.",
+            "url": "https://doi.org/10.1111/1756-2171.70052",
+            "authors": "Giovanni Compiani, Ilya Morozov, Stephan Seiler",
+            "date": "2026-12-01",
+            "abstract_en": "ABSTRACT We propose a demand estimation approach that leverages unstructured data to infer substitution patterns. Using pre‐trained deep learning models, we extract embeddings from product images and textual descriptions and incorporate them into a mixed logit demand model. This approach enables demand estimation even when researchers lack data on product attributes or when consumers value hard‐to‐quantify attributes such as visual design. Using a choice experiment, we show this approach substantially outperforms standard attribute‐based models at counterfactual predictions of second choices. We also apply it to 40 product categories offered on Amazon.com and consistently find that unstructured data are informative about substitution patterns.",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Preemptive Entry and Technology Diffusion: The Market for Drive‐In Theaters",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70056",
-            "authors": "Ricard Gil, Jean‐François Houde, Shilong Sun, Yuya Takahashi",
-            "date": "2026-09-01",
-            "abstract_en": "ABSTRACT This article studies entry preemption in new industries. We first test a key prediction of dynamic entry games: Entry preemption is most relevant in intermediate‐sized markets, where firms face highest uncertainty about future entry. Using US drive‐in theater market (1945–1957) data, we find robust evidence for this non‐monotonic relationship between market size and early entry probability. We then estimate a dynamic entry game, and quantify preemption effects through counterfactual analysis. Preemptive motives increase early entry by up to 40% in mid‐size markets, raising entry costs by 5% and reducing firms' expected value by 1%.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
+              "人工智能"
             ]
           }
         ],
@@ -761,36 +761,11 @@
         "category": "Industrial organization",
         "issn": "0167-7187",
         "resolved_name": "International Journal of Industrial Organization",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 2,
-        "total_in_issue": 18,
-        "papers": [
-          {
-            "title_en": "Convergence to collusion in algorithmic pricing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103339",
-            "authors": "Kevin Michael Frick",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Dynamics and determinants of exporter survival: A machine learning approach",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103340",
-            "authors": "Abyaya Neopane",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 2,
+        "papers": [],
         "error": null
       },
       {
@@ -800,42 +775,17 @@
         "category": "Innovation",
         "issn": "0048-7333",
         "resolved_name": "Research Policy",
-        "issue_title": "Volume 56, Issue 1",
+        "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 11,
-        "total_in_issue": 22,
+        "matched_count": 2,
+        "total_in_issue": 3,
         "papers": [
           {
-            "title_en": "The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105657",
-            "authors": "Pelle Berkhout, Anne Rainville, Matthijs Janssen, Koen Frenken",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策",
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Industrial policy in times of market power",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105638",
-            "authors": "Domenico Delli Gatti, Roberta Terranova, Enrico Maria Turco",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105633",
-            "authors": "Sean (Tsuhsiang) Hsu, Susan K. Cohen, Yaoyi Jing",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -843,100 +793,15 @@
             ]
           },
           {
-            "title_en": "The cost of the buzz? A sufficiency threshold perspective on digital transformation disclosure and cost of equity capital",
+            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105661",
-            "authors": "Lane Matthews, Julian M. Müller, Nikolai Kazantsev, Mariano L.M. Heyden",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.respol.2026.105667",
+            "authors": "Pierre Boutros, Eliana Diodati, Michele Pezzoni, Fabiana Visentin",
+            "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
-            ]
-          },
-          {
-            "title_en": "Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105659",
-            "authors": "Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新",
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Innovation adoption across regions: psychological openness and the early diffusion of digital platforms",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105610",
-            "authors": "Tobias Ebert, Martin Obschonka, Luca M. Aiello, Jeff Potter, P. Jason Rentfrow, Samuel D. Gosling",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105654",
-            "authors": "Hao Wang, Ying Jiang",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Selective industrial policy for the EU open strategic autonomy: The role of products' relatedness",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105656",
-            "authors": "Filippo Bontadini, Valentina Meliciani",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Challenges, opportunities, and policies for dual use innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105658",
-            "authors": "Matthijs J. Janssen, Bart Hollants, Maryse M.H. Chappin, Ellen H.M. Moors",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Who Gains from creative destruction? Evidence from high-quality entrepreneurship in the United States",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105642",
-            "authors": "Astrid Marinoni, John Voorheis",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105655",
-            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
             ]
           }
         ],
@@ -1251,105 +1116,21 @@
         "category": "Environment",
         "issn": "0095-0696",
         "resolved_name": "Journal of Environmental Economics and Management",
-        "issue_title": "Published 2027-01",
+        "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 8,
-        "total_in_issue": 22,
+        "matched_count": 1,
+        "total_in_issue": 3,
         "papers": [
           {
-            "title_en": "The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam",
+            "title_en": "The effect of climate-related disasters on inventor mobility: Evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103439",
-            "authors": "Trinh Pham",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Where does the marginal methane molecule come from? Implications of LNG exports for US natural gas supply and methane emissions",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103444",
-            "authors": "Brian C. Prest",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Window-dressing in environmental regulation: Short-term incentives and temporary abatement",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103415",
-            "authors": "Zhengwen Liu, Hong Ma, Fangrui Zhang",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Environmental regulation, markup, and price: Evidence from China's paper industry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103435",
-            "authors": "Chunhua Wang, Zhiyun Wang, Weisi Xie, Haitao Yin",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Standards and technology innovation with search",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103431",
-            "authors": "Lluís M. Granero, Santiago J. Rubio",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103440",
+            "authors": "Yu Shen, Yang Lei, Xinwei Xu",
+            "date": "2027-02-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
-            ]
-          },
-          {
-            "title_en": "Air pollution and conflict in West Africa: The effects of the Harmattan dust",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103413",
-            "authors": "A. Delgerchuluun, K. Kis-Katos, K. Perlik",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Agricultural input subsidy reform and water quality: Evidence from Zambia",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103433",
-            "authors": "Jiale Yan",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Air pollution, smoky days, and hours worked",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103428",
-            "authors": "H. Ron Chan, Martino Pelli, Veronica Vienne",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
             ]
           }
         ],
@@ -1391,9 +1172,21 @@
         "resolved_name": "Energy Economics",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
-        "matched_count": 7,
-        "total_in_issue": 19,
+        "matched_count": 12,
+        "total_in_issue": 31,
         "papers": [
+          {
+            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
+            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
@@ -1411,6 +1204,18 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109698",
             "authors": "Lucas Pordeus, Werner Kristjanpoller, Benjamin Miranda Tabak",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Decarbonization with heterogeneous knowledge creation and technology tipping",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109707",
+            "authors": "Lucas Bretschger",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1443,6 +1248,18 @@
             ]
           },
           {
+            "title_en": "Institutional race-to-the-bottom and asymmetric market synergy: Spatial linkages and carbon emissions in China's energy-intensive industries",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109723",
+            "authors": "Dong Li, Jiajia Duan, Weilin Liu",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
             "title_en": "Synergistic policy intervention for green investment and bond pricing: An optimization framework with carbon credits and subsidies",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109705",
@@ -1456,10 +1273,10 @@
             ]
           },
           {
-            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_en": "A latent regional greenhouse gas emissions index for Ukraine's energy sector: Insights from a MIMIC model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
-            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109710",
+            "authors": "Serhiy Lyeonov, Aleksandra Kuzior, Nadiya Kostyuchenko, Denys Smolennikov",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1472,6 +1289,30 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109719",
             "authors": "Shanshan Yu, Jie Wu, Juntao Du, Yanwu Song",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Feed-in-Tariff with unexpected emission rebound? Incomplete carbon pricing and inter-fuel substitution in manufacturing",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109704",
+            "authors": "Aline Mortha, Toshi H. Arimura",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
+            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2003,7 +1844,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 5,
+        "total_in_issue": 10,
         "papers": [],
         "error": null
       },
@@ -2016,9 +1857,21 @@
         "resolved_name": "Journal of Development Economics",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
-        "matched_count": 3,
-        "total_in_issue": 40,
+        "matched_count": 4,
+        "total_in_issue": 45,
         "papers": [
+          {
+            "title_en": "Introduction to special issue: Integrating earth observation into impact studies in agriculture and climate change",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103965",
+            "authors": "Ariel BenYishay, Karen Macours, Manjula Ranagalage, Kunwar K. Singh",
+            "date": "2027-02-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "Can pollution monitors work where they do not measure? Evidence from China",
             "title_zh": "",
@@ -2068,7 +1921,7 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 3,
-        "total_in_issue": 36,
+        "total_in_issue": 37,
         "papers": [
           {
             "title_en": "Transportation networks, technology adoption, and structural transformation",
@@ -2130,33 +1983,21 @@
         "category": "Industrial organization",
         "issn": "0741-6261",
         "resolved_name": "The RAND Journal of Economics",
-        "issue_title": "Volume 57, Issue 3",
+        "issue_title": "Volume 57, Issue 4",
         "issue_url": "https://onlinelibrary.wiley.com/journal/17562171",
-        "matched_count": 2,
-        "total_in_issue": 16,
+        "matched_count": 1,
+        "total_in_issue": 7,
         "papers": [
           {
-            "title_en": "Cleaner but Volatile Energy? The Effect of Coal Plant Retirement on Market Competition in the Wholesale Electricity Market",
+            "title_en": "Demand Estimation with Text and Image Data",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70064",
-            "authors": "Harim Kim",
-            "date": "2026-09-01",
-            "abstract_en": "ABSTRACT The energy transition from coal to gas is reshaping the power sector to rely more on gas generation, which is cleaner but has more variable input costs. Using counterfactual analysis, I study the competitive effects of this transition, by considering several transition paths that differ in the types of firms involved in retiring coal plants and investing in gas plants. I show that the variable nature of the marginal cost of gas generation creates an environment in which market power could increase after the transition. However, the transition's impact on competition depends on the characteristics of the firms investing in new gas generation; the adverse impact is mitigated under a well‐planned transition that leads to a more competitive industry structure.",
+            "url": "https://doi.org/10.1111/1756-2171.70052",
+            "authors": "Giovanni Compiani, Ilya Morozov, Stephan Seiler",
+            "date": "2026-12-01",
+            "abstract_en": "ABSTRACT We propose a demand estimation approach that leverages unstructured data to infer substitution patterns. Using pre‐trained deep learning models, we extract embeddings from product images and textual descriptions and incorporate them into a mixed logit demand model. This approach enables demand estimation even when researchers lack data on product attributes or when consumers value hard‐to‐quantify attributes such as visual design. Using a choice experiment, we show this approach substantially outperforms standard attribute‐based models at counterfactual predictions of second choices. We also apply it to 40 product categories offered on Amazon.com and consistently find that unstructured data are informative about substitution patterns.",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Preemptive Entry and Technology Diffusion: The Market for Drive‐In Theaters",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70056",
-            "authors": "Ricard Gil, Jean‐François Houde, Shilong Sun, Yuya Takahashi",
-            "date": "2026-09-01",
-            "abstract_en": "ABSTRACT This article studies entry preemption in new industries. We first test a key prediction of dynamic entry games: Entry preemption is most relevant in intermediate‐sized markets, where firms face highest uncertainty about future entry. Using US drive‐in theater market (1945–1957) data, we find robust evidence for this non‐monotonic relationship between market size and early entry probability. We then estimate a dynamic entry game, and quantify preemption effects through counterfactual analysis. Preemptive motives increase early entry by up to 40% in mid‐size markets, raising entry costs by 5% and reducing firms' expected value by 1%.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
+              "人工智能"
             ]
           }
         ],
@@ -2169,36 +2010,11 @@
         "category": "Industrial organization",
         "issn": "0167-7187",
         "resolved_name": "International Journal of Industrial Organization",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 2,
-        "total_in_issue": 18,
-        "papers": [
-          {
-            "title_en": "Convergence to collusion in algorithmic pricing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103339",
-            "authors": "Kevin Michael Frick",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Dynamics and determinants of exporter survival: A machine learning approach",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103340",
-            "authors": "Abyaya Neopane",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "人工智能"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 2,
+        "papers": [],
         "error": null
       },
       {
@@ -2208,42 +2024,17 @@
         "category": "Innovation",
         "issn": "0048-7333",
         "resolved_name": "Research Policy",
-        "issue_title": "Volume 56, Issue 1",
+        "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 11,
-        "total_in_issue": 22,
+        "matched_count": 2,
+        "total_in_issue": 3,
         "papers": [
           {
-            "title_en": "The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105657",
-            "authors": "Pelle Berkhout, Anne Rainville, Matthijs Janssen, Koen Frenken",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策",
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Industrial policy in times of market power",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105638",
-            "authors": "Domenico Delli Gatti, Roberta Terranova, Enrico Maria Turco",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105633",
-            "authors": "Sean (Tsuhsiang) Hsu, Susan K. Cohen, Yaoyi Jing",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -2251,100 +2042,15 @@
             ]
           },
           {
-            "title_en": "The cost of the buzz? A sufficiency threshold perspective on digital transformation disclosure and cost of equity capital",
+            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105661",
-            "authors": "Lane Matthews, Julian M. Müller, Nikolai Kazantsev, Mariano L.M. Heyden",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.respol.2026.105667",
+            "authors": "Pierre Boutros, Eliana Diodati, Michele Pezzoni, Fabiana Visentin",
+            "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
-            ]
-          },
-          {
-            "title_en": "Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105659",
-            "authors": "Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新",
-              "人工智能"
-            ]
-          },
-          {
-            "title_en": "Innovation adoption across regions: psychological openness and the early diffusion of digital platforms",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105610",
-            "authors": "Tobias Ebert, Martin Obschonka, Luca M. Aiello, Jeff Potter, P. Jason Rentfrow, Samuel D. Gosling",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105654",
-            "authors": "Hao Wang, Ying Jiang",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Selective industrial policy for the EU open strategic autonomy: The role of products' relatedness",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105656",
-            "authors": "Filippo Bontadini, Valentina Meliciani",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Challenges, opportunities, and policies for dual use innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105658",
-            "authors": "Matthijs J. Janssen, Bart Hollants, Maryse M.H. Chappin, Ellen H.M. Moors",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "Who Gains from creative destruction? Evidence from high-quality entrepreneurship in the United States",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105642",
-            "authors": "Astrid Marinoni, John Voorheis",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
-            ]
-          },
-          {
-            "title_en": "When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105655",
-            "authors": "Seyyed Milad Shirvani, Ari Van Assche, Ekaterina Turkina",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新"
             ]
           }
         ],
@@ -2659,105 +2365,21 @@
         "category": "Environment",
         "issn": "0095-0696",
         "resolved_name": "Journal of Environmental Economics and Management",
-        "issue_title": "Published 2027-01",
+        "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 8,
-        "total_in_issue": 22,
+        "matched_count": 1,
+        "total_in_issue": 3,
         "papers": [
           {
-            "title_en": "The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam",
+            "title_en": "The effect of climate-related disasters on inventor mobility: Evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103439",
-            "authors": "Trinh Pham",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Where does the marginal methane molecule come from? Implications of LNG exports for US natural gas supply and methane emissions",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103444",
-            "authors": "Brian C. Prest",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Window-dressing in environmental regulation: Short-term incentives and temporary abatement",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103415",
-            "authors": "Zhengwen Liu, Hong Ma, Fangrui Zhang",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Environmental regulation, markup, and price: Evidence from China's paper industry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103435",
-            "authors": "Chunhua Wang, Zhiyun Wang, Weisi Xie, Haitao Yin",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Standards and technology innovation with search",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103431",
-            "authors": "Lluís M. Granero, Santiago J. Rubio",
-            "date": "2027-01-01",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103440",
+            "authors": "Yu Shen, Yang Lei, Xinwei Xu",
+            "date": "2027-02-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "创新"
-            ]
-          },
-          {
-            "title_en": "Air pollution and conflict in West Africa: The effects of the Harmattan dust",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103413",
-            "authors": "A. Delgerchuluun, K. Kis-Katos, K. Perlik",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Agricultural input subsidy reform and water quality: Evidence from Zambia",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103433",
-            "authors": "Jiale Yan",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Air pollution, smoky days, and hours worked",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jeem.2026.103428",
-            "authors": "H. Ron Chan, Martino Pelli, Veronica Vienne",
-            "date": "2027-01-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
             ]
           }
         ],
@@ -2799,9 +2421,21 @@
         "resolved_name": "Energy Economics",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
-        "matched_count": 7,
-        "total_in_issue": 19,
+        "matched_count": 12,
+        "total_in_issue": 31,
         "papers": [
+          {
+            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
+            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
@@ -2819,6 +2453,18 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109698",
             "authors": "Lucas Pordeus, Werner Kristjanpoller, Benjamin Miranda Tabak",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Decarbonization with heterogeneous knowledge creation and technology tipping",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109707",
+            "authors": "Lucas Bretschger",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2851,6 +2497,18 @@
             ]
           },
           {
+            "title_en": "Institutional race-to-the-bottom and asymmetric market synergy: Spatial linkages and carbon emissions in China's energy-intensive industries",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109723",
+            "authors": "Dong Li, Jiajia Duan, Weilin Liu",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
             "title_en": "Synergistic policy intervention for green investment and bond pricing: An optimization framework with carbon credits and subsidies",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109705",
@@ -2864,10 +2522,10 @@
             ]
           },
           {
-            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_en": "A latent regional greenhouse gas emissions index for Ukraine's energy sector: Insights from a MIMIC model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
-            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109710",
+            "authors": "Serhiy Lyeonov, Aleksandra Kuzior, Nadiya Kostyuchenko, Denys Smolennikov",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2880,6 +2538,30 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.eneco.2026.109719",
             "authors": "Shanshan Yu, Jie Wu, Juntao Du, Yanwu Song",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Feed-in-Tariff with unexpected emission rebound? Incomplete carbon pricing and inter-fuel substitution in manufacturing",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109704",
+            "authors": "Aline Mortha, Toshi H. Arimura",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
+          {
+            "title_en": "Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109694",
+            "authors": "Federico Carril-Caccia, Ana Cuadros, Juliette Milgram Baleix",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2977,7 +2659,7 @@
       "papers": [],
       "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: 403 Client Error: Forbidden for url: https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv"
     },
-    "total_matches": 88,
+    "total_matches": 75,
     "note": "Latest issue TOCs from economics top journals and field-top journals plus recent NBER Working Papers, filtered by title/abstract keywords for industrial policy, innovation, green development, and artificial intelligence."
   }
 }
