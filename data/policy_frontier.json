@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08 06:40:50",
+  "updated_at": "2026-12-15 14:31:29",
   "schema_version": 1,
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 119,
+    "fail_count": 118,
     "failed_examples": [
       "Investment, Emissions, and Reliability in Electricity Markets :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
       "This paper explores how to reduce emissions from electricity generation while preventing b :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, please recharge your ",
@@ -568,10 +568,10 @@
         "category": "Public economics",
         "issn": "0047-2727",
         "resolved_name": "Journal of Public Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 10,
+        "total_in_issue": 5,
         "papers": [],
         "error": null
       },
@@ -585,7 +585,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 4,
-        "total_in_issue": 49,
+        "total_in_issue": 51,
         "papers": [
           {
             "title_en": "Introduction to special issue: Integrating earth observation into impact studies in agriculture and climate change",
@@ -648,7 +648,7 @@
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 0,
-        "total_in_issue": 1,
+        "total_in_issue": 2,
         "papers": [],
         "error": null
       },
@@ -727,9 +727,22 @@
         "resolved_name": "International Journal of Industrial Organization",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 0,
-        "total_in_issue": 3,
-        "papers": [],
+        "matched_count": 1,
+        "total_in_issue": 4,
+        "papers": [
+          {
+            "title_en": "Who bears the loss from technological innovation? Evidence from used car auctions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.ijindorg.2026.103359",
+            "authors": "Xiaogang Che, Tong Li, Jun Zhao",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          }
+        ],
         "error": null
       },
       {
@@ -741,14 +754,26 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 2,
-        "total_in_issue": 7,
+        "matched_count": 4,
+        "total_in_issue": 9,
         "papers": [
           {
-            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_en": "Development of university technology transfer ecosystems: A longitudinal analysis of policy, system, and organisational structure",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105666",
-            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "url": "https://doi.org/10.1016/j.respol.2026.105687",
+            "authors": "Peter Lindelöf, Roland Hellberg",
+            "date": "2027-03-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "Can technology transfers save innovation? Evidence from China",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105686",
+            "authors": "Zhangfeng Jin, Klaus Prettner",
             "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -766,6 +791,18 @@
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
+            ]
+          },
+          {
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "date": "2027-03-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
             ]
           }
         ],
@@ -1081,9 +1118,21 @@
         "resolved_name": "Journal of Environmental Economics and Management",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 1,
-        "total_in_issue": 3,
+        "matched_count": 2,
+        "total_in_issue": 6,
         "papers": [
+          {
+            "title_en": "Understanding carbon leakage",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103457",
+            "authors": "Christoph Böhringer, Knut Einar Rosendahl",
+            "date": "2027-02-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "The effect of climate-related disasters on inventor mobility: Evidence from China",
             "title_zh": "",
@@ -1136,7 +1185,7 @@
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
         "matched_count": 12,
-        "total_in_issue": 24,
+        "total_in_issue": 21,
         "papers": [
           {
             "title_en": "Carbon prices, production network leakage, and net climate benefits: Evidence from Chinese cities",
@@ -1163,10 +1212,10 @@
             ]
           },
           {
-            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
+            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
-            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
+            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1175,10 +1224,10 @@
             ]
           },
           {
-            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
+            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
-            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
+            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1226,10 +1275,10 @@
             ]
           },
           {
-            "title_en": "Cross-regional computing power dispatching and corporate ESG: Evidence from China",
+            "title_en": "Do carbon price forecasts improve compliance procurement? Evidence from European Union Allowances",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109735",
-            "authors": "Ao Zhou, Jie Zhang, Fanglin Chen",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109760",
+            "authors": "Muzi Chen, Difang Huang, Shouyang Wang, Xinghan Xia",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1250,10 +1299,10 @@
             ]
           },
           {
-            "title_en": "Is endogenous technical change better for modeling co-benefits of air pollution control and carbon abatement in China? A comparative analysis of LBD and AEEI of renewable energy based on CGE model",
+            "title_en": "Cross-regional computing power dispatching and corporate ESG: Evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109711",
-            "authors": "Bo Shi, Qiuhui Jiang, Minjun Shi",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109735",
+            "authors": "Ao Zhou, Jie Zhang, Fanglin Chen",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1262,27 +1311,28 @@
             ]
           },
           {
-            "title_en": "Distributional and efficiency impacts of supranational carbon budget allocations",
+            "title_en": "Artificial intelligence and corporate carbon emissions: Evidence on green-oriented production factor reconfiguration in Chinese manufacturing firms",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109699",
-            "authors": "Gustav Fredriksson, Florian Landis, Sebastian Rausch",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109750",
+            "authors": "Hongxia Wang, Ke Li, Yanhua Li",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
+              "绿色发展",
+              "人工智能"
             ]
           },
           {
-            "title_en": "Institutional race-to-the-bottom and asymmetric market synergy: Spatial linkages and carbon emissions in China's energy-intensive industries",
+            "title_en": "Effect of new energy city pilot on energy resilience: Evidence from PSM-DID, double machine learning and spatial econometric model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109723",
-            "authors": "Dong Li, Jiajia Duan, Weilin Liu",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109763",
+            "authors": "Kunlu Zhou, Jiuping Xu",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
+              "人工智能"
             ]
           }
         ],
@@ -1295,72 +1345,11 @@
         "category": "Environment / energy",
         "issn": "0928-7655",
         "resolved_name": "Resource and Energy Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/resource-and-energy-economics",
-        "matched_count": 5,
-        "total_in_issue": 13,
-        "papers": [
-          {
-            "title_en": "Does renewable energy policy reduce recycling? Considering the conflicts between environmental targets",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101602",
-            "authors": "Daisuke Ichinose",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "When cutting subsidies increases farmers’ profits: Modelling groundwater management in India",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101608",
-            "authors": "Tharayil Shereef Amjath-Babu, Renan Goetz, A.V. Manjunatha, Ernst-August Nuppenau, Javier Tapia, Angels Xabadia",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Can households drive the energy transition?",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101600",
-            "authors": "Corinne Chaton, Samy Zitouni",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Overcoming the Carbon Trap in the Global South",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101599",
-            "authors": "Lucas Bretschger, Evgenij Komarov, Matthias Leuthard",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Did China’s pilot emissions trading scheme reduce CO2 emissions? Evidence from a meta-analysis",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101606",
-            "authors": "Yanxia Yu, Chenfei Qu, Tom Coupé, Mathilda Featherston-Lardeux, Andreas Löschel, Arne R. Weiss, Da Zhang",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 2,
+        "papers": [],
         "error": null
       },
       {
@@ -1372,7 +1361,7 @@
         "matched_count": 0,
         "total_recent_considered": 0,
         "papers": [],
-        "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: 403 Client Error: Forbidden for url: https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv"
+        "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: HTTPSConnectionPool(host='data.nber.org', port=443): Max retries exceeded with url: /nber_paper_chapter_metadata/tsv/ref.tsv (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nber.org', port=443) at 0x771e69fdb990>, 'Connection to data.nber.org timed out. (connect timeout=25)'))"
       }
     ],
     "journals": [
@@ -1782,10 +1771,10 @@
         "category": "Public economics",
         "issn": "0047-2727",
         "resolved_name": "Journal of Public Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
         "matched_count": 0,
-        "total_in_issue": 10,
+        "total_in_issue": 5,
         "papers": [],
         "error": null
       },
@@ -1799,7 +1788,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 4,
-        "total_in_issue": 49,
+        "total_in_issue": 51,
         "papers": [
           {
             "title_en": "Introduction to special issue: Integrating earth observation into impact studies in agriculture and climate change",
@@ -1862,7 +1851,7 @@
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 0,
-        "total_in_issue": 1,
+        "total_in_issue": 2,
         "papers": [],
         "error": null
       },
@@ -1941,9 +1930,22 @@
         "resolved_name": "International Journal of Industrial Organization",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 0,
-        "total_in_issue": 3,
-        "papers": [],
+        "matched_count": 1,
+        "total_in_issue": 4,
+        "papers": [
+          {
+            "title_en": "Who bears the loss from technological innovation? Evidence from used car auctions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.ijindorg.2026.103359",
+            "authors": "Xiaogang Che, Tong Li, Jun Zhao",
+            "date": "2027-01-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          }
+        ],
         "error": null
       },
       {
@@ -1955,14 +1957,26 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 2,
-        "total_in_issue": 7,
+        "matched_count": 4,
+        "total_in_issue": 9,
         "papers": [
           {
-            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_en": "Development of university technology transfer ecosystems: A longitudinal analysis of policy, system, and organisational structure",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105666",
-            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "url": "https://doi.org/10.1016/j.respol.2026.105687",
+            "authors": "Peter Lindelöf, Roland Hellberg",
+            "date": "2027-03-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
+            ]
+          },
+          {
+            "title_en": "Can technology transfers save innovation? Evidence from China",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105686",
+            "authors": "Zhangfeng Jin, Klaus Prettner",
             "date": "2027-03-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -1980,6 +1994,18 @@
             "abstract_zh": "",
             "matched_topics": [
               "人工智能"
+            ]
+          },
+          {
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "authors": "Onur Bayar, Thomas J. Chemmanur, Qing Ma",
+            "date": "2027-03-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新"
             ]
           }
         ],
@@ -2295,9 +2321,21 @@
         "resolved_name": "Journal of Environmental Economics and Management",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-        "matched_count": 1,
-        "total_in_issue": 3,
+        "matched_count": 2,
+        "total_in_issue": 6,
         "papers": [
+          {
+            "title_en": "Understanding carbon leakage",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jeem.2026.103457",
+            "authors": "Christoph Böhringer, Knut Einar Rosendahl",
+            "date": "2027-02-01",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "绿色发展"
+            ]
+          },
           {
             "title_en": "The effect of climate-related disasters on inventor mobility: Evidence from China",
             "title_zh": "",
@@ -2350,7 +2388,7 @@
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/energy-economics",
         "matched_count": 12,
-        "total_in_issue": 24,
+        "total_in_issue": 21,
         "papers": [
           {
             "title_en": "Carbon prices, production network leakage, and net climate benefits: Evidence from Chinese cities",
@@ -2377,10 +2415,10 @@
             ]
           },
           {
-            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
+            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
-            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
+            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2389,10 +2427,10 @@
             ]
           },
           {
-            "title_en": "A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism",
+            "title_en": "Carbon reduction effects of market access deregulation: evidence from China's market access negative list pilot",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109721",
-            "authors": "Caixia Tan, Limin You, Shiwei Yu, Yida Du",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109714",
+            "authors": "Song Nie, Chenghao Xie, Gang Zeng, Qiang Ji, Lihao Wang",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2440,10 +2478,10 @@
             ]
           },
           {
-            "title_en": "Cross-regional computing power dispatching and corporate ESG: Evidence from China",
+            "title_en": "Do carbon price forecasts improve compliance procurement? Evidence from European Union Allowances",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109735",
-            "authors": "Ao Zhou, Jie Zhang, Fanglin Chen",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109760",
+            "authors": "Muzi Chen, Difang Huang, Shouyang Wang, Xinghan Xia",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2464,10 +2502,10 @@
             ]
           },
           {
-            "title_en": "Is endogenous technical change better for modeling co-benefits of air pollution control and carbon abatement in China? A comparative analysis of LBD and AEEI of renewable energy based on CGE model",
+            "title_en": "Cross-regional computing power dispatching and corporate ESG: Evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109711",
-            "authors": "Bo Shi, Qiuhui Jiang, Minjun Shi",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109735",
+            "authors": "Ao Zhou, Jie Zhang, Fanglin Chen",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
@@ -2476,27 +2514,28 @@
             ]
           },
           {
-            "title_en": "Distributional and efficiency impacts of supranational carbon budget allocations",
+            "title_en": "Artificial intelligence and corporate carbon emissions: Evidence on green-oriented production factor reconfiguration in Chinese manufacturing firms",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109699",
-            "authors": "Gustav Fredriksson, Florian Landis, Sebastian Rausch",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109750",
+            "authors": "Hongxia Wang, Ke Li, Yanhua Li",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
+              "绿色发展",
+              "人工智能"
             ]
           },
           {
-            "title_en": "Institutional race-to-the-bottom and asymmetric market synergy: Spatial linkages and carbon emissions in China's energy-intensive industries",
+            "title_en": "Effect of new energy city pilot on energy resilience: Evidence from PSM-DID, double machine learning and spatial econometric model",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.eneco.2026.109723",
-            "authors": "Dong Li, Jiajia Duan, Weilin Liu",
+            "url": "https://doi.org/10.1016/j.eneco.2026.109763",
+            "authors": "Kunlu Zhou, Jiuping Xu",
             "date": "2027-01-01",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "绿色发展"
+              "人工智能"
             ]
           }
         ],
@@ -2509,72 +2548,11 @@
         "category": "Environment / energy",
         "issn": "0928-7655",
         "resolved_name": "Resource and Energy Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/resource-and-energy-economics",
-        "matched_count": 5,
-        "total_in_issue": 13,
-        "papers": [
-          {
-            "title_en": "Does renewable energy policy reduce recycling? Considering the conflicts between environmental targets",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101602",
-            "authors": "Daisuke Ichinose",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "When cutting subsidies increases farmers’ profits: Modelling groundwater management in India",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101608",
-            "authors": "Tharayil Shereef Amjath-Babu, Renan Goetz, A.V. Manjunatha, Ernst-August Nuppenau, Javier Tapia, Angels Xabadia",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业政策"
-            ]
-          },
-          {
-            "title_en": "Can households drive the energy transition?",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101600",
-            "authors": "Corinne Chaton, Samy Zitouni",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Overcoming the Carbon Trap in the Global South",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101599",
-            "authors": "Lucas Bretschger, Evgenij Komarov, Matthias Leuthard",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          },
-          {
-            "title_en": "Did China’s pilot emissions trading scheme reduce CO2 emissions? Evidence from a meta-analysis",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.reseneeco.2026.101606",
-            "authors": "Yanxia Yu, Chenfei Qu, Tom Coupé, Mathilda Featherston-Lardeux, Andreas Löschel, Arne R. Weiss, Da Zhang",
-            "date": "2026-12-01",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "绿色发展"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 2,
+        "papers": [],
         "error": null
       }
     ],
@@ -2587,9 +2565,9 @@
       "matched_count": 0,
       "total_recent_considered": 0,
       "papers": [],
-      "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: 403 Client Error: Forbidden for url: https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv"
+      "error": "GET failed for https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv: HTTPSConnectionPool(host='data.nber.org', port=443): Max retries exceeded with url: /nber_paper_chapter_metadata/tsv/ref.tsv (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nber.org', port=443) at 0x771e69fdb990>, 'Connection to data.nber.org timed out. (connect timeout=25)'))"
     },
-    "total_matches": 72,
+    "total_matches": 71,
     "note": "Latest issue TOCs from economics top journals and field-top journals plus recent NBER Working Papers, filtered by title/abstract keywords for industrial policy, innovation, green development, and artificial intelligence."
   }
 }
